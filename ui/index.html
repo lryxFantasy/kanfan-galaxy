@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>看番银河系 · My Watch Galaxy</title>
+<meta name="description" content="个人看番 / 影视 / 漫画打分与推荐系统">
+<link rel="stylesheet" href="style.css?v=20261126q">
+<link rel="stylesheet" href="galaxy.css?v=20261126q">
+  <link rel="stylesheet" href="quiz.css?v=20261126q">
+<link rel="stylesheet" href="coop.css?v=20261126q">
+<link rel="stylesheet" href="mobile.css?v=20261126q">
+<meta name="theme-color" content="#07080d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#" id="brandHome" title="回到全部（清空筛选）">
+      <div class="brand-mark">◉</div>
+      <div class="brand-txt">
+        <b>看番银河系</b>
+        <span>WATCH&nbsp;GALAXY</span>
+      </div>
+    </a>
+
+    <div class="who-tog" id="whoTog" title="当前在给谁打分">
+      <button data-who="me" class="on">我</button>
+      <button data-who="partner">对象</button>
+    </div>
+
+    <div class="search-wrap" id="searchWrap">
+      <span class="ico">⌕</span>
+      <input id="search" type="text" placeholder="搜标题 / 原名 / 标签…  （按 / 聚焦）" autocomplete="off" spellcheck="false">
+      <button class="search-clear" id="searchClear" title="清空">✕</button>
+    </div>
+
+    <div class="top-actions">
+      <button class="btn icon-only" id="btnAdd" title="添加一条">
+        <span>＋</span><span class="lbl">添加</span>
+      </button>
+      <button class="btn icon-only" id="btnExport" title="导出备份（JSON）">
+        <span>↓</span><span class="lbl">导出</span>
+      </button>
+      <button class="btn icon-only" id="btnImport" title="从备份恢复">
+        <span>↑</span><span class="lbl">导入</span>
+      </button>
+      <button class="btn quizbtn" id="btnQuiz" title="打分模式：一张一张过，按 1~9 给分">
+        <span>⚡</span><span class="lbl">打分模式</span>
+      </button>
+      <button class="btn coopbtn" id="btnCoop" title="双人模式：对比两个人的星团，找出都可能爱看的">
+        <span>⚭</span><span class="lbl">双人</span>
+      </button>
+      <button class="btn primary" id="btnRandom" title="随便抽一部没看过的（按 r）">
+        <span>⚄</span><span class="lbl">抽一部</span>
+      </button>
+    </div>
+  </div>
+
+  <nav class="tabs" id="tabs"></nav>
+</header>
+
+<section class="statsbar" id="statsbar"></section>
+
+<section class="filters">
+  <div class="frow">
+    <span class="flabel">状态</span>
+    <div id="stFilters" class="chips"></div>
+    <div class="spacer"></div>
+    <div class="viewtog" id="viewTog">
+      <button data-view="grid" class="on" title="卡片视图">▦</button>
+      <button data-view="list" title="列表视图">☰</button>
+      <button data-view="universe" title="星系图（相似的作品会靠在一起）">✦</button>
+    </div>
+    <select class="sortsel" id="sort">
+      <option value="score">按分数 ↓</option>
+      <option value="scoreUp">按分数 ↑</option>
+      <option value="year">按年份 ↓</option>
+      <option value="yearUp">按年份 ↑</option>
+      <option value="title">按标题</option>
+      <option value="random">随机</option>
+    </select>
+  </div>
+  <div class="frow">
+    <span class="flabel">标签</span>
+    <div class="tagsel" id="tagSel"></div>
+    <button class="tagmore" id="tagMore">＋ 选标签</button>
+    <button class="tagblank" id="tagClearInline" title="清空已选标签">✕</button>
+  </div>
+  <div class="frow famrow">
+    <span class="flabel">家族</span>
+    <div id="famFilters" class="chips"></div>
+  </div>
+</section>
+
+<!-- 标签筛选面板：移出 .filters，做成居中的全屏浮层，不再被 sticky 顶栏/内容层遮住 -->
+<div class="tagback" id="tagBack"></div>
+<div class="tagpanel" id="tagPanel">
+  <div class="tp-head">
+    <span class="tp-title">按标签筛选 <i id="tpCount">0</i></span>
+    <input class="tp-search" id="tagSearch" placeholder="搜标签…" autocomplete="off" spellcheck="false">
+    <button class="tp-btn" id="tagClear">清空</button>
+    <button class="tp-btn tp-x" id="tagClose">✕</button>
+  </div>
+  <div class="tp-body" id="tagGroups"></div>
+</div>
+
+<main class="wrap">
+  <div class="grid" id="grid"></div>
+
+  <div class="u2" id="universe">
+    <canvas id="uniCanvas2"></canvas>
+
+    <div class="u2-head">
+      <div class="u2-title" id="u2Title">银 河 系</div>
+      <div class="u2-sub" id="u2Sub">9 个星团 · 点一个进去看看它下面的星系</div>
+      <div class="u2-trail" id="u2Trail"></div>
+    </div>
+
+    <div class="u2-actions">
+      <button id="u2Dim" title="三维星系 ⇄ 二维平面图">2D</button>
+      <button id="u2Fit" title="复位视角（双击画布同效）">复位</button>
+      <button id="u2Spin" title="开启 / 关闭空闲自转">自转</button>
+      <button id="u2Axes" title="看相似度怎么算的">算法</button>
+    </div>
+
+    <div class="u2-panel" id="u2Panel">
+      <div class="p-cap">相似度 = 标签重合 60% + 11 条客观属性 40%</div>
+      <div id="u2AxisList"></div>
+      <div class="p-foot">标签由 <b>tags.js</b> 统一设定（382 个 / 12 组），属性来自 taxonomy.js。两者都是对作品的客观描述，不掺个人分类。</div>
+    </div>
+
+    <div class="u2-hint" id="u2Hint">拖动旋转视角 · Shift+拖动 平移 · 滚轮推拉镜头 · 点星查看 · 双击复位</div>
+  </div>
+</main>
+
+<footer class="foot" id="foot"></footer>
+
+<div class="modal-mask" id="mask">
+  <div class="modal" id="modal"></div>
+</div>
+
+<!-- 打分模式：全屏游戏化界面 -->
+<div class="quiz" id="quiz"></div>
+<div class="coop" id="coop"></div>
+
+<div class="toast" id="toast"></div>
+<input type="file" id="fileInput" accept=".json,application/json" style="display:none">
+
+<script src="data.js?v=20261126q"></script>
+<script src="library.js?v=20261126q"></script>
+<script src="covers.js?v=20261126q"></script>
+<script src="tags.js?v=20261126q"></script>
+<script src="tagw.js?v=20261126q"></script>
+<script src="ratings.js?v=20261126q"></script>
+  <script src="galaxy.js?v=20261126q"></script>
+<script src="taxonomy.js?v=20261126q"></script>
+<script src="atoms2.js?v=20261126q"></script>
+<script src="universe2.js?v=20261126q"></script>
+<script src="app.js?v=20261126q"></script>
+<script src="coop.js?v=20261126q"></script>
+<script src="quiz.js?v=20261126q"></script>
+</body>
+</html>

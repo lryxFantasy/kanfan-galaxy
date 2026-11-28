@@ -1,0 +1,188 @@
+/* ============================================================
+   手机适配（≤ 640px）
+   目标：把「顶栏 + 筛选 + 统计」从占掉半屏压到 ~1/4 屏，
+        不留横向溢出，触控目标 ≥ 40px
+   ============================================================ */
+
+@media (max-width: 640px) {
+
+  /* ---------- 顶栏：三行压成紧凑两行 ---------- */
+  .topbar-inner {
+    padding: 8px 12px;
+    gap: 8px;
+    row-gap: 8px;
+  }
+  .brand { gap: 7px; }
+  .brand-mark { width: 27px; height: 27px; font-size: 14px; }
+  .brand-txt b { font-size: 13px; letter-spacing: -.2px; }
+  .brand-txt span { display: none; }
+
+  .who-tog { padding: 2px; gap: 1px; }
+  .who-tog button { padding: 4px 8px; font-size: 11px; min-width: 34px; }
+
+  .btn { height: 34px; padding: 0 9px; font-size: 12px; }
+  .btn .lbl { display: none; }
+  .btn.icon-only span:first-child { font-size: 14px; }
+  /* 打分模式 / 双人 / 抽一部在手机上保留文字，其余只留图标 */
+  .btn.quizbtn .lbl,
+  .btn.coopbtn .lbl,
+  .btn.primary .lbl { display: inline; font-size: 11px; }
+  .btn.quizbtn,
+  .btn.coopbtn,
+  .btn.primary { padding: 0 9px; }
+
+  .search-wrap { height: 34px; }
+  .search-wrap input { font-size: 13px; }
+  .search-wrap input::placeholder { font-size: 12px; }
+
+  .tabs { padding: 0 12px; }
+  .tab { padding: 8px 10px 9px; font-size: 12px; }
+  .tab .n { font-size: 9px; padding: 1px 4px; }
+
+  /* ---------- 统计条：单行横滚，不再折成三行 ---------- */
+  .statsbar {
+    padding: 9px 12px 2px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 7px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .statsbar::-webkit-scrollbar { display: none; }
+  .stat {
+    flex: 0 0 auto;
+    min-width: 74px;
+    padding: 8px 10px;
+    border-radius: 10px;
+  }
+  .stat .v { font-size: 16px; }
+  .stat .k { font-size: 9px; }
+  .stat.dist { flex: 0 0 auto; min-width: 196px; }
+  .stat.dist .bar { height: 34px; }
+
+  /* ---------- 筛选：每行横滚，家族行收起 ---------- */
+  .filters { padding: 8px 12px 10px; gap: 6px; }
+  .frow {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 6px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 1px;
+  }
+  .frow::-webkit-scrollbar { display: none; }
+  .frow.famrow { display: none; }          /* 家族轴已被标签筛选取代，手机省空间 */
+  .chips { flex-wrap: nowrap; }
+  .flabel { min-width: auto; flex-shrink: 0; font-size: 10px; }
+  .spacer { display: none; }
+  .chip { padding: 5px 10px; font-size: 11.5px; flex-shrink: 0; }
+  .viewtog, .sortsel { flex-shrink: 0; }
+  .sortsel { height: 32px; font-size: 12px; }
+  .tagsel { min-height: 0; }
+  .tagmore, .tagblank { flex-shrink: 0; }
+
+  /* ---------- 卡片：2 列，行距收紧 ---------- */
+  .wrap { padding: 11px 12px 46px; }
+  .grid { gap: 9px; }
+  .ttl { font-size: 12px; }
+  .ctags { gap: 3px; }
+  .ctag { font-size: 9px; padding: 1px 4px; }
+
+  /* ---------- 详情弹层：整屏 + 打分键更大更好点 ---------- */
+  .modal-mask { padding: 0; align-items: flex-end; }
+  .modal {
+    max-width: none;
+    width: 100%;
+    max-height: 93dvh;
+    border-radius: 18px 18px 0 0;
+    animation: sheetUp .24s cubic-bezier(.2,.8,.3,1);
+  }
+  @keyframes sheetUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to   { opacity: 1; transform: none; }
+  }
+  .mhead { padding: 17px 16px 13px; }
+  .mhead h2 { font-size: 17px; }
+  .mhead .close { top: 12px; right: 12px; width: 32px; height: 32px; }
+  .mbody { padding: 15px 16px 22px; gap: 15px; }
+
+  .scorer {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+  }
+  .scorebtn {
+    height: 46px;
+    padding: 0;
+    font-size: 15px;
+    border-radius: 11px;
+  }
+  .scorebtn.clr {
+    grid-column: 1 / -1;
+    height: 38px;
+    font-size: 12.5px;
+  }
+
+  /* 外部评分三行：数值与人数分列，不挤一起 */
+  .rt-c { display: none; }
+
+  /* 弹层里的分组标签：胶囊加大 */
+  .tgchip { padding: 4px 9px; font-size: 11.5px; }
+
+  /* ---------- 标签筛选面板：占满 ---------- */
+  .tagpanel {
+    width: calc(100vw - 12px);
+    height: calc(100dvh - 24px);
+    border-radius: 16px;
+  }
+  .tp-head { padding: 12px 14px; gap: 8px; }
+  .tp-search { flex: 1 1 100%; order: 3; height: 36px; }
+  .tp-body { padding: 10px 12px 16px; }
+  .tchip { padding: 6px 11px; font-size: 12px; }
+
+  /* ---------- 星系图：用 dvh，避免手机地址栏挤压 ---------- */
+  .u2 { height: calc(100dvh - 210px); min-height: 420px; }
+  .u2-head { padding: 12px 14px 0; }
+  .u2-title { font-size: 15px; letter-spacing: .34em; }
+  .u2-sub { font-size: 10.5px; }
+  .u2-actions { right: 10px; top: 10px; gap: 5px; }
+  .u2-actions button { height: 30px; padding: 0 9px; font-size: 11px; }
+  .u2-hint { font-size: 10px; padding: 0 14px 10px; }
+  .u2-tip { max-width: calc(100vw - 20px); font-size: 11px; }
+
+  /* ---------- 打分模式 ---------- */
+  .qz-card { max-width: calc(100vw - 24px); }
+  .qz-keys {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    justify-content: stretch;
+  }
+  .qz-k { width: auto; height: 48px; }
+  .qz-k span { display: none; }
+  .qz-k b { font-size: 16px; }
+  .qz-cap { top: 2px; left: 4px; font-size: 8px; }
+
+  /* ---------- 双人模式 ---------- */
+  .co-panel { width: 100%; height: 100%; border-radius: 0; }
+  .co-head { padding: 13px 14px; flex-wrap: wrap; gap: 8px; }
+  .co-table { font-size: 11.5px; }
+  .co-c1 { min-width: 88px; }
+  .co-card { padding: 9px 10px; }
+
+  /* ---------- 通用：底部安全区 ---------- */
+  .wrap { padding-bottom: calc(46px + env(safe-area-inset-bottom, 0px)); }
+}
+
+/* 超窄机（iPhone SE 320~360） */
+@media (max-width: 380px) {
+  .btn.quizbtn .lbl,
+  .btn.coopbtn .lbl,
+  .btn.primary .lbl { display: none; }
+  .grid { gap: 8px; }
+  .stat { min-width: 68px; }
+  .scorer { grid-template-columns: repeat(5, 1fr); gap: 5px; }
+  .scorebtn { height: 42px; font-size: 13.5px; }
+}
