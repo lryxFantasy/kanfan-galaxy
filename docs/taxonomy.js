@@ -168,7 +168,7 @@ JOJO 第六部 石之海|-|荒木飞吕彦|manga|3c|town|linear|battle|gore|cold
 功夫|-|-|orig|film|town|linear|battle|gore|absurd|real|classic
 `;
 
-/* 候选库 262 部（与 library.js 标题一一对应） */
+/* 候选库 328 部（与 library.js 标题一一对应） */
 const TAXO_LIB = String.raw`
 诚如神之所说|-|-|manga|2c|school|linear|deathgame|gore|dark|bold|cult
 达尔文游戏|-|-|manga|1c|town|linear|deathgame|gore|dark|cel|niche
@@ -432,6 +432,73 @@ dele 删除人生|-|-|orig|1c|work|episodic|investig|mild|cold|real|hit
 让子弹飞|-|-|novel|film|hist|linear|power|gore|absurd|real|classic
 我不是药神|-|-|orig|film|daily|linear|court|mild|tear|real|award
 言叶之庭 短篇|CoMixWave|新海诚|orig|short|daily|linear|romcom|none|tear|real|hit
+刀剑神域|A-1|伊藤智彦|ln|2c|cyber|linear|deathgame|gore|dark|cel|hit
+刀剑神域II|A-1|伊藤智彦|ln|2c|cyber|linear|deathgame|harm|dark|cel|hit
+东京喰种√A|Pierrot|森田修平|manga|1c|modern|linear|battle|gore|dark|bold|hit
+东京喰种:re|Pierrot|渡部稳宽|manga|1c|modern|linear|battle|gore|dark|bold|hit
+东京喰种:re 第二季|Pierrot|渡部稳宽|manga|1c|modern|linear|battle|gore|dark|bold|cult
+妖精的尾巴|-|石平信司|manga|long|fantasy|linear|battle|harm|hot|cel|hit
+青之驱魔师|A-1|冈村天斋|manga|2c|modern|linear|battle|gore|hot|cel|hit
+Another|PAWorks|水岛努|ln|1c|school|linear|horror|gore|oppress|cel|hit
+哥布林杀手|WhiteFox|尾崎隆晴|ln|1c|fantasy|linear|battle|gore|dark|cel|hit
+Darling in the Franxx|-|锦织敦史|orig|2c|postapoc|linear|battle|gore|tear|cel|hit
+狂赌之渊××|Madhouse|林祐一郎|manga|1c|school|linear|duel|harm|cold|bold|cult
+恶魔高校DxD|TNK|柳泽哲也|ln|1c|modern|linear|battle|gore|hot|cel|hit
+我的妹妹哪有这么可爱|AIC|神户洋行|ln|1c|daily|linear|romcom|none|warm|cel|cult
+埃罗芒阿老师|A-1|竹下良平|ln|1c|daily|linear|romcom|none|warm|cel|cult
+贤者之孙|SilverLink|田村正文|ln|1c|fantasy|linear|battle|harm|hot|cel|cult
+带着智能手机闯荡异世界|Ashi|柳濑雄之|ln|1c|fantasy|linear|battle|mild|warm|cel|cult
+异世界魔王与召唤少女的奴隶魔术|Ajiado|村野佑太|ln|1c|fantasy|linear|battle|gore|hot|cel|cult
+博人传 火影忍者新世代|Pierrot|阿部记之|manga|long|fantasy|linear|battle|harm|hot|cel|cult
+一拳超人 第三季|J.C.Staff|铃木智|manga|1c|town|linear|battle|gore|absurd|cel|cult
+终末的女武神|Graphinica|大久保政雄|manga|1c|fantasy|linear|duel|gore|hot|3d|cult
+侦探已经死了|ENGI|栗原学|ln|1c|modern|linear|investig|harm|cold|cel|cult
+加速世界|Sunrise|小原正和|ln|2c|cyber|linear|battle|harm|hot|cel|cult
+人渣的本愿|Lerche|安藤正臣|manga|1c|school|linear|romcom|mild|dark|cel|cult
+新妹魔王的契约者|IMS|斋藤久|ln|1c|modern|linear|battle|gore|hot|cel|cult
+女友成双|Tezuka|铃木孝聪|manga|1c|school|linear|romcom|none|absurd|cel|cult
+掠夺者|GeekToys|神户洋行|manga|2c|postapoc|linear|battle|gore|dark|cel|cult
+不正经的魔术讲师与禁忌教典|Liden|和卜凑|ln|1c|fantasy|linear|battle|harm|hot|cel|cult
+魔法科高中的劣等生|Madhouse|小野学|ln|2c|school|linear|battle|harm|cold|cel|hit
+约会大作战|AIC|元永庆太郎|ln|1c|modern|linear|battle|harm|hot|cel|hit
+罪恶王冠|ProductionIG|荒木哲郎|orig|2c|modern|linear|battle|gore|dark|bold|cult
+学战都市Asterisk|A-1|小野学|ln|1c|school|linear|duel|harm|hot|cel|cult
+漆黑的子弹|-|小岛正幸|ln|1c|postapoc|linear|battle|gore|dark|cel|cult
+精灵幻想记|-|山崎理|ln|1c|fantasy|linear|battle|harm|warm|cel|cult
+租借女友|TMS|古贺一臣|manga|1c|town|linear|romcom|none|absurd|cel|hit
+政宗君的复仇|SilverLink|凑未来|manga|1c|school|linear|romcom|none|playful|cel|hit
+平凡职业造就世界最强|-|吉本欣司|ln|1c|fantasy|linear|battle|gore|dark|cel|cult
+家有女友|Diomedea|井畑翔太|manga|1c|town|linear|romcom|mild|tear|cel|cult
+高校之神|Madhouse|朴性厚|manga|1c|town|linear|battle|gore|hot|bold|hit
+六花的勇者|Passione|高桥丈夫|ln|1c|fantasy|linear|investig|gore|cold|cel|cult
+魔王学院的不适任者|SilverLink|大沼心|ln|1c|fantasy|linear|battle|gore|hot|cel|hit
+盾之勇者成名录 第三季|KinemaCitrus|垪和等|ln|1c|fantasy|linear|battle|gore|dark|cel|cult
+无彩限的怪灵世界|京都动画|石原立也|ln|1c|school|linear|battle|mild|playful|cel|cult
+citrus|Passione|高桥丈夫|manga|1c|school|linear|romcom|none|tear|cel|cult
+第一次的辣妹|-|古贺一臣|manga|1c|school|linear|romcom|mild|absurd|cel|cult
+散华礼弥|Deen|畠山守|manga|1c|town|linear|horror|gore|dark|cel|cult
+IS 无限斯特拉托斯|8bit|菊地康仁|ln|1c|school|linear|battle|mild|hot|cel|cult
+路人女主的养成方法|A-1|龟井干太|ln|1c|school|linear|romcom|none|playful|cel|cult
+Gamers!|PineJam|冈本学|ln|1c|school|linear|romcom|none|absurd|cel|cult
+我的朋友很少|AIC|斋藤久|ln|1c|school|linear|romcom|none|absurd|cel|cult
+伪恋|Shaft|新房昭之|manga|2c|school|linear|romcom|none|playful|bold|hit
+甘城光辉游乐园|京都动画|武本康弘|ln|1c|town|linear|romcom|mild|absurd|cel|cult
+白金终局|SignalMD|高桥秀弥|manga|2c|town|linear|deathgame|gore|dark|cel|cult
+无能力者娜娜|Bridge|石平信司|manga|1c|school|linear|deathgame|gore|cold|cel|niche
+骸骨骑士大人异世界冒险中|-|小野胜巳|ln|1c|fantasy|linear|battle|harm|hot|cel|niche
+战斗员派遣中|J.C.Staff|赤城博昭|ln|1c|fantasy|linear|battle|harm|absurd|cel|niche
+双星之阴阳师|Pierrot|田口智久|manga|3c|fantasy|linear|battle|harm|hot|cel|niche
+哑铃，能举多少公斤|DogaKobo|山本裕介|manga|1c|daily|linear|sport|none|absurd|cel|niche
+粗点心战争|Feel|高柳滋仁|manga|1c|daily|linear|romcom|none|warm|cel|niche
+问题儿童都来自异世界|Diomedea|草川启造|ln|1c|fantasy|linear|battle|harm|hot|cel|niche
+怪物事变|Ajiado|藤森雅也|manga|1c|modern|linear|investig|gore|cold|cel|niche
+寄宿学校的朱丽叶|Liden|宅野诚起|manga|1c|school|linear|romcom|none|playful|cel|niche
+杜鹃的婚约|-|赤城博昭|manga|2c|school|linear|romcom|none|absurd|cel|niche
+恋爱与谎言|Liden|宅野诚起|manga|1c|school|linear|romcom|mild|tear|cel|niche
+噬血狂袭|SilverLink|山本秀世|ln|2c|modern|linear|battle|gore|hot|cel|niche
+零之使魔|J.C.Staff|岩崎明|ln|1c|fantasy|linear|battle|harm|hot|cel|cult
+龙珠GT|东映|葛西治|manga|long|fantasy|linear|battle|harm|hot|cel|cult
+
 `;
 
 /* 属性轴定义：k=键 n=显示名 w=相似度权重 */

@@ -1190,7 +1190,7 @@ function draw(ts) {
     const persp = SS[i] * 1.0;
     /* 尺寸随透视变化：近大远小。
        单层星图里每颗星就是一部作品，没打分的也得能看见。
-       另外 363 颗星铺满整屏，小屏上得比大屏更大才看得清，所以按画布短边再放一道。 */
+       另外 465 颗星铺满整屏，小屏上得比大屏更大才看得清，所以按画布短边再放一道。 */
     const starK = Math.max(0.95, Math.min(1.85, Math.min(W, H) / 620));
     const base = (2.55 + (s === null ? 0.55 : 0.45 + s * 1.22)) * (0.58 + persp * 0.86) * starK;
     const puls = 1 + 0.055 * Math.sin(ts / 880 + i * 1.7);
@@ -1216,7 +1216,7 @@ function draw(ts) {
       ctx.fill();
     }
 
-    /* 星点本体：太小的话 363 颗看下去像灰尘，给一个 1.5px 下限 */
+    /* 星点本体：太小的话 465 颗看下去像灰尘，给一个 1.5px 下限 */
     const coreR = Math.max(1.5, base * puls);
     const rec = RECS && RECS[i];
     if (rec && rec.set && on) {

@@ -4,7 +4,7 @@
         + 手工判断（93 部真人电影/真人剧/欧美动画）
         + 元数据派生（媒介 / 篇幅 / 暴力尺度 / 年代）
    生成脚本：_archive/tags/_mktags.mjs
-   条目：399    标签种类：382
+   条目：465    标签种类：384
    格式：标题|tagcode tagcode ...
    ============================================================ */
 
@@ -822,6 +822,73 @@ dele 删除人生|adultcast coldopen conspiracy crime detective duelmind episodi
 活着|adultcast comingofage family hist lenFilm livefilm social tragedy war
 大话西游|comedy fantasy hist lenFilm livefilm magic myth parody reincarnation romance surrealcomedy timemanip tragedy unrequited
 功夫|comedy gang hist hype lenFilm livefilm martial parody school slapstick stylish training
+刀剑神域|ai amnesia deathgame fairy femalecast foundfamily hetero isekai malelead medieval prison sword teencast timeskip tragedy travel unrequited urbanfantasy videogame virtualworld
+刀剑神域II|assassin bullying crossdress deathgame femalecast femalelead femharem guns hetero isekai kuudere malelead royale sword teencast tomboy tragedy unrequited videogame virtualworld
+东京喰种√A|adultcast antihero bodyhorror college detective gore hetero malelead military myth police power seinen snow urban urbanfantasy
+东京喰种:re|adultcast amnesia bodyhorror crossdress detective did femdom gore hetero hikikomori malelead martial myth police seinen slapstick timeskip tragedy unrequited urban urbanfantasy
+东京喰种:re 第二季|adultcast bodyhorror cgi detective did dragon gore hetero lovetriangle malelead myth police seinen timemanip timeskip trans unrequited urban urbanfantasy
+妖精的尾巴|adoption adultcast altu animals anthropo astro demon dragon ensemble femalelead foundfamily isekai lostcivil magic malelead medieval nudity power shounen tanned teencast timeskip travel work
+青之驱魔师|adoption bodyhorror cgi club demon exorcism guns horti malelead power religion school shounen sword teencast tragedy twins urbanfantasy wuxia youkai
+Another|assassin bodyhorror curse deathgame femalelead ghost gore kuudere malelead memmanip philosophy rural school seinen suicide survival teacher teencast tragedy twins urbanfantasy
+哥布林杀手|adultcast cgi dungeon elf femharem foundfamily goblin god gore magic malelead medieval nudity rape rehab revenge rural survival sword torture tragedy
+Darling in the Franxx|alien bodyhorror cohabit comingofage conspiracy demon dystopia eco experiment femalelead femdom foundfamily gore hetero interspecies kaiju lgbt lostcivil lovetriangle malelead memmanip military monstergirl orphan politics postapoc pregnancy psychosexual robot space superrobot survival teencast timeskip tragedy travel tsundere unrequited yandere
+狂赌之渊××|antihero cgi club deathgame femalecast femalelead gamble genderbend idol lgbt ojou revenge school shounen slavery suicide teencast twins villainess yandere
+恶魔高校DxD|afterlife alchemy angel deathgame demon dragon femalecast femharem foundfamily god gore henshin hetero kemono kuudere magic malelead monstergirl nekomimi nudity nun power reincarnation school shounen succubus teencast urban urbanfantasy
+我的妹妹哪有这么可爱|badminton chuuni comingofage cosplay familylife femalecast femharem hetero incest kuudere lovetriangle malelead modeling otaku parody school teencast tsundere urban writing
+埃罗芒阿老师|assassin childcast drawing feet femalecast femalelead femharem hetero hikikomori lovetriangle malelead meta nudity otaku parody teencast tsundere unrequited videogame work writing
+贤者之孙|adoption ageregression altu club comingofage demon ensemble foundfamily god hetero isekai magic malelead marriage medieval reincarnation school
+带着智能手机闯荡异世界|afterlife agegap femalecast femharem hetero isekai kemono kuudere magic malelead marriage medieval twins
+异世界魔王与召唤少女的奴隶魔术|antihero cohabit curse demon elf femalecast femharem isekai kemono kuudere magic malelead monstergirl nekomimi nudity power rape slapstick slavery tanned virtualworld
+博人传 火影忍者新世代|adoption childcast cyborg deathgame did episodic god malelead martial ninja pingpong power royale school shounen sword timemanip
+一拳超人 第三季|adultcast antihero cosmichorror cyborg drugs ensemble god guns kaiju malecast malelead martial ninja parody power satire seinen shapeshift superhero surrealcomedy sword urban urbanfantasy
+终末的女武神|adultcast afterlife did ensemble femalelead god gore hist malecast martial myth nudity power royale samurai seinen spear survival sword timemanip war
+侦探已经死了|achrono agegap ai alien amnesia bodyhorror bodyswap crime detective did femalelead femharem guns hetero idol lovetriangle malelead police power prison robot shapeshift superrobot terror tragedy urbanfantasy
+加速世界|bullying femalelead henshin hetero isekai kuudere lovetriangle malelead motorcycle philosophy school teencast timemanip videogame virtualworld
+人渣的本愿|agegap bisexual comingofage fakelove femalecast femalelead hetero lgbt lovetriangle malelead nudity philosophy psychosexual school seinen teencast tragedy unrequited yuri
+新妹魔王的契约者|agegap classiclit demon femalecast femharem henshin hetero kaiju kuudere magic malelead monstergirl nudity philosophy school slavery spear succubus sword teacher teencast tsundere urban urbanfantasy
+女友成双|cohabit cosplay crossdress femalecast femharem hetero lovetriangle malelead nudity parody satire school shounen slapstick teencast tsundere videogame yandere
+掠夺者|femalelead fugitive hetero isekai lostcivil lovetriangle magic malelead military postapoc school shounen sword tanned timemanip tragedy war
+不正经的魔术讲师与禁忌教典|antihero femalecast femharem gore kuudere magic malelead school teacher tsundere
+魔法科高中的劣等生|adultcast cgi femharem gore guns hetero incest kuudere magic malelead military nudity politics school teencast terror
+约会大作战|alien cgi ensemble femalecast femharem gore guns henshin hetero kuudere lovetriangle malelead nudity parody power school slapstick sword teencast timemanip tsundere urban urbanfantasy yandere
+罪恶王冠|antihero bodyhorror crime disability dystopia femalelead femharem incest kuudere malelead nekomimi nudity pandemic politics postapoc power realrobot terror tragedy urban yandere
+学战都市Asterisk|ai club femharem guns kuudere magic malelead robot school sword teencast urbanfantasy vampire war
+漆黑的子弹|conspiracy femharem gore guns kaiju kemono malelead military monstergirl pandemic postapoc power revenge seinen suicide tragedy urbanfantasy yandere
+精灵幻想记|bullying classwar femharem hetero isekai kemono magic malelead medieval power reincarnation school slavery sword timeskip travel
+租借女友|acting adultcast antihero college fakelove feet femalecast femalelead femharem hetero lovetriangle malelead nudity shounen slapstick surrealcomedy tsundere unrequited urban work
+政宗君的复仇|bullying femalecast femharem fitness hetero kuudere lovetriangle maid malelead ojou revenge school shounen tsundere
+平凡职业造就世界最强|altu antihero cannibalism cgi chuuni cohabit conspiracy cosmichorror deathgame demon dragon drugs dungeon exiled femalecast femharem gore guns isekai kemono kuudere magic malelead medieval monstergirl nudity pirate revenge royale sword teencast tragedy tsundere vampire
+家有女友|agegap club cohabit familylife femalelead femharem hetero lgbt lovetriangle malelead nudity school shounen teacher tragedy tsundere
+高校之神|adoption cgi cult ensemble foreign god kemono magic malelead martial power rotoscope royale shounen sword teencast terror urban urbanfantasy
+六花的勇者|assassin cgi demon detective ensemble fugitive hetero kemono kuudere magic malelead monstergirl survival sword travel
+魔王学院的不适任者|altu conspiracy crime demon gore hetero kuudere lovetriangle magic malelead medieval memmanip musical power reincarnation school sword teencast timemanip tragedy tsundere twins war
+盾之勇者成名录 第三季|antihero archery assassin cgi dragon femharem isekai kemono kingdom magic malelead martial medieval revenge slavery surrealcomedy sword travel
+无彩限的怪灵世界|club edu ensemble episodic exorcism femalecast femharem kuudere malelead martial myth power school teacher teencast tsundere urbanfantasy youkai
+citrus|agegap bisexual brokenfamily cohabit femalecast femalelead gyaru kuudere lgbt lovetriangle nudity psychosexual school teacher teencast unrequited urban yuri
+第一次的辣妹|bisexual cosplay femalelead femharem gyaru hetero lgbt lovetriangle malelead nudity otaku parody school shounen slapstick tanned teencast tsundere unrequited urban work
+散华礼弥|agegap animals cohabit femalelead hetero incest interspecies kuudere lovetriangle maid malelead medicine monstergirl nudity ojou rural school shounen torture tragedy unrequited zombie
+IS 无限斯特拉托斯|ai aviation cgi club crossdress femalecast femharem foreign henshin hetero kuudere malelead nudity realrobot robot school sword teencast tsundere
+路人女主的养成方法|club drawing ensemble femalecast femharem hetero kuudere lovetriangle malelead meta nudity otaku school tsundere videogame writing
+Gamers!|boardgame club did ensemble esports femharem hetero lovetriangle malelead meta nudity otaku parody school slapstick teencast tsundere unrequited urban videogame
+我的朋友很少|bullying chuuni club crossdress femalecast femharem genderbend hetero malelead nudity nun school tsundere videogame
+伪恋|arrmarriage comingofage crossdress fakelove femalecast femalelead femharem gang hetero kuudere lovetriangle mafia malelead school shounen slapstick tomboy tsundere yakuza
+甘城光辉游乐园|amnesia animals curse disability dragon dungeon econ ensemble fairy guns hetero kuudere magic malelead mermaid nudity ojou parody pirate school slapstick surrealcomedy urbanfantasy work
+白金终局|adultcast angel archery bullying cgi conspiracy cosmichorror crime deathgame denpa ensemble god gore henshin hetero hikikomori kuudere lgbt malelead philosophy politics power rape religion royale shounen suicide survival teencast timeskip tragedy urban urbanfantasy yandere
+无能力者娜娜|antihero assassin bullying conspiracy crime detective ensemble espionage femalelead gore kuudere memmanip necro photo power revenge rural school shapeshift shounen survival teencast timemanip tragedy urbanfantasy yuri zombie
+骸骨骑士大人异世界冒险中|cgi conspiracy curse demon dragon elf food gore isekai kemono magic malelead medieval nekomimi ninja nudity politics rape skeleton slapstick slavery sword tsundere
+战斗员派遣中|altu antihero cannibalism chimera cyborg demon disability femalecast femalelead femharem guns isekai kuudere langbarrier magic malelead monstergirl parody robot tsundere war yandere
+双星之阴阳师|demon exorcism femalelead ghost lovetriangle magic malelead revenge shounen sword timeskip tragedy twins urbanfantasy yandere
+哑铃，能举多少公斤|athletics boxing cgdc cosplay edu episodic femalecast femalelead fitness food gyaru meta nudity parody school shounen tanned teacher tomboy urban
+粗点心战争|econ edu episodic femalecast food hetero lovetriangle malelead rural shounen work
+问题儿童都来自异世界|delinquent demon fairy fairytale gamble god isekai kemono maid malelead myth power spear vampire
+怪物事变|animals bar bodyhorror bullying childcast demon detective femboy foundfamily gore kemono kuudere lovetriangle malecast malelead monsterboy monstergirl nekomimi orphan rape shapeshift shounen tragedy tsundere urban urbanfantasy vampire youkai
+寄宿学校的朱丽叶|athletics bullying crossdress femalecast femharem foreign gang hetero lgbt lovetriangle malelead parody school shounen tsundere twins
+杜鹃的婚约|altu arrmarriage cohabit cosplay femalelead femharem hetero lovetriangle malelead school shounen shrine
+恋爱与谎言|arrmarriage comingofage crossdress dystopia harem hetero lgbt lovetriangle malelead otaku school shounen teencast tsundere yandere
+噬血狂袭|ai alchemy angel anthropo femharem gore kuudere magic malelead nudity power school spear terror urbanfantasy vampire witch
+零之使魔|aviation bullying dragon femalelead femharem hetero isekai kuudere langbarrier magic maid malelead ojou school slapstick slavery sword tanned tsundere war
+龙珠GT|ageregression ai alien dragon henshin magic malelead martial power shounen space superrobot
+
 `;
 
 const TAG_MAP = (() => {

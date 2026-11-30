@@ -1,7 +1,7 @@
 /* ============================================================
    封面图数据（自动生成，勿手改）
    来源：AniList GraphQL（日漫）+ TVMaze（欧美动画）+ IMDb suggestion（真人电影/剧）
-   已本地化到 covers/ 目录         条数：399
+   已本地化到 covers/ 目录         条数：465
    格式：标题|本地路径 或 远程URL|主色
    生成脚本：_archive/covers/_dl.mjs / _fetch_missing.mjs / _merge.mjs / _fix_bad.py + _apply.py（2026-11-26 修 26 条错配）
    ============================================================ */
@@ -406,6 +406,73 @@ dele 删除人生|covers/9020a4d5a60b.jpg|
 活着|covers/a17f0b7e7353.jpg|
 大话西游|covers/d9f3205eabe9.jpg|
 功夫|covers/53fe43cf06ed.jpg|
+刀剑神域|covers/5e8c66d24536.jpg|#e4bb5d
+刀剑神域II|covers/a81d5f05a38c.jpg|#e42843
+东京喰种√A|covers/75d148554c41.jpg|#e47828
+东京喰种:re|covers/615f430d6725.jpg|#282878
+东京喰种:re 第二季|covers/d0d481fa8d9c.jpg|#f1e4c9
+妖精的尾巴|covers/22672204fbfc.jpg|#e45d50
+青之驱魔师|covers/b6f713ecadb3.jpg|#aed6f1
+Another|covers/442c0184eb4c.jpg|#e47850
+哥布林杀手|covers/7d72a605ef6b.jpg|#5d93e4
+Darling in the Franxx|covers/2a73b6e303a7.jpg|#f15043
+狂赌之渊××|covers/398616f3ec4a.jpg|#8650e4
+恶魔高校DxD|covers/8b790f0f0e96.jpg|#334455
+我的妹妹哪有这么可爱|covers/9da5685a5497.jpg|#334455
+埃罗芒阿老师|covers/1ab48431e804.jpg|#5093fe
+贤者之孙|covers/94810337e7f0.jpg|#334455
+带着智能手机闯荡异世界|covers/12191214be87.jpg|#334455
+异世界魔王与召唤少女的奴隶魔术|covers/a26bd9bdb25e.jpg|#f1bb1a
+博人传 火影忍者新世代|covers/bb074a014f5e.jpg|#00c9ff
+一拳超人 第三季|covers/51cabe066e08.jpg|#e4ae50
+终末的女武神|covers/6b2a08c32d89.jpg|#e47843
+侦探已经死了|covers/160ec3d0eac4.jpg|#a1d6f1
+加速世界|covers/bbe8b4679352.jpg|#f1ae43
+人渣的本愿|covers/fa671beef2c1.jpg|#e4355d
+新妹魔王的契约者|covers/bdc80c1eae73.jpg|#f1d6a1
+女友成双|covers/f58f79d92e39.jpg|#e45d93
+掠夺者|covers/4b0ac57f45f3.jpg|#f1ae5d
+不正经的魔术讲师与禁忌教典|covers/13794c856789.jpg|#5da1e4
+魔法科高中的劣等生|covers/d35af72da062.jpg|#5dbbe4
+约会大作战|covers/f850d15e1688.jpg|#f1bb43
+罪恶王冠|covers/ff0a0ac4624d.jpg|#2893a1
+学战都市Asterisk|covers/6db6e5fc4ed6.jpg|#f1ae50
+漆黑的子弹|covers/edfecb5f2e4f.jpg|#f1a150
+精灵幻想记|covers/cd22d10f54b7.jpg|#50aee4
+租借女友|covers/ebb46374300a.jpg|#f1c950
+政宗君的复仇|covers/182609cf5374.jpg|#a1c9e4
+平凡职业造就世界最强|covers/91ae2051499d.jpg|#334455
+家有女友|covers/5684db52b8d5.jpg|#e45d28
+高校之神|covers/2d86b4aa4013.jpg|#f1ae5d
+六花的勇者|covers/1058f696cae5.jpg|#e49350
+魔王学院的不适任者|covers/46bd75579abf.jpg|#865de4
+盾之勇者成名录 第三季|covers/4445d1c0aa0e.jpg|#e4ae5d
+无彩限的怪灵世界|covers/d7a07af78fcd.jpg|#5daee4
+citrus|covers/b29a3099fe2e.jpg|#35aef1
+第一次的辣妹|covers/f155870d824e.jpg|#43aef1
+散华礼弥|covers/51f100b45351.jpg|#bbd6f1
+IS 无限斯特拉托斯|covers/6903a8567906.jpg|#334455
+路人女主的养成方法|covers/9013adc462f7.jpg|#6ba1d6
+Gamers!|covers/6e21302c4006.jpg|#f1d635
+我的朋友很少|covers/e4c95d38b2f7.jpg|#e4bb5d
+伪恋|covers/106244c64ece.jpg|#e4935d
+甘城光辉游乐园|covers/384f8257b2f9.jpg|#e4ae50
+白金终局|covers/1ee204ca74a0.jpg|#f15078
+无能力者娜娜|covers/5f985ead1d63.jpg|#f1ae5d
+骸骨骑士大人异世界冒险中|covers/aff59c79b08c.jpg|#5d86e4
+战斗员派遣中|covers/a59ea54b5052.jpg|#d6bb78
+双星之阴阳师|covers/9537180501ae.jpg|#febb50
+哑铃，能举多少公斤|covers/f90ba9d95cb3.jpg|#e4505d
+粗点心战争|covers/d632978ca177.jpg|#f1a15d
+问题儿童都来自异世界|covers/e8091958626f.jpg|#78e435
+怪物事变|covers/389c295e5e8a.jpg|#e4a15d
+寄宿学校的朱丽叶|covers/27dabc2b8a64.jpg|#e4a150
+杜鹃的婚约|covers/20dc1f201eba.jpg|#d6f135
+恋爱与谎言|covers/eb3d0ba270a8.jpg|#e40d5d
+噬血狂袭|covers/4d20af46fd8c.jpg|#50bbe4
+零之使魔|covers/2a0308085579.jpg|#3578e4
+龙珠GT|covers/996fc018001b.jpg|#e4ae50
+
 `;
 
 const COVERS = (() => {

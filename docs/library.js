@@ -269,4 +269,71 @@ dele 删除人生|dele|2018|drama|悬疑,数字遗产|||info|
 新世界|New World|2013|film|黑帮,卧底|||info|
 让子弹飞|Let the Bullets Fly|2010|film|荒诞,隐喻|||crazy|
 我不是药神|Dying to Survive|2018|film|现实,人性|||other|
+刀剑神域|Sword Art Online|2012|anime|ai,amnesia,deathgame,fairy|||other|火但分一般 AniList 70 / pop 736641
+刀剑神域II|Sword Art Online II|2014|anime|assassin,bullying,crossdress,deathgame|||other|火但分一般 AniList 65 / pop 461140
+东京喰种√A|Tokyo Ghoul √A|2015|anime|adultcast,antihero,bodyhorror,college|||other|火但分一般 AniList 67 / pop 415868
+东京喰种:re|Tokyo Ghoul:re|2018|anime|adultcast,amnesia,bodyhorror,crossdress|||other|火但分一般 AniList 61 / pop 314918
+东京喰种:re 第二季|Tokyo Ghoul:re 2|2018|anime|adultcast,bodyhorror,cgi,detective|||other|火但分一般 AniList 62 / pop 243198
+妖精的尾巴|FAIRY TAIL|2009|anime|adoption,adultcast,altu,animals|||other|火但分一般 AniList 72 / pop 388871
+青之驱魔师|Ao no Exorcist|2011|anime|adoption,bodyhorror,cgi,club|||other|火但分一般 AniList 72 / pop 469712
+Another|Another|2012|anime|assassin,bodyhorror,curse,deathgame|||other|火但分一般 AniList 71 / pop 393679
+哥布林杀手|Goblin Slayer|2018|anime|adultcast,cgi,dungeon,elf|||other|火但分一般 AniList 71 / pop 310547
+Darling in the Franxx|Darling in the Franxx|2018|anime|alien,bodyhorror,cohabit,comingofage|||other|火但分一般 AniList 69 / pop 512873
+狂赌之渊××|Kakegurui ××|2019|anime|antihero,cgi,club,deathgame|||other|火但分一般 AniList 70 / pop 241022
+恶魔高校DxD|High School DxD|2012|anime|afterlife,alchemy,angel,deathgame|||other|火但分一般 AniList 69 / pop 322927
+我的妹妹哪有这么可爱|Ore no Imouto ga Konna ni Kawaii Wake ga Nai|2010|anime|badminton,chuuni,comingofage,cosplay|||other|火但分一般 AniList 65 / pop 149072
+埃罗芒阿老师|Eromanga Sensei|2017|anime|assassin,childcast,drawing,feet|||other|火但分一般 AniList 59 / pop 189700
+贤者之孙|Kenja no Mago|2019|anime|adoption,ageregression,altu,club|||other|火但分一般 AniList 64 / pop 190052
+带着智能手机闯荡异世界|Isekai wa Smartphone to Tomo ni.|2017|anime|afterlife,agegap,femalecast,femharem|||other|火但分一般 AniList 57 / pop 160772
+异世界魔王与召唤少女的奴隶魔术|Isekai Maou to Shoukan Shoujo no Dorei Majutsu|2018|anime|antihero,cohabit,curse,demon|||other|火但分一般 AniList 66 / pop 211461
+博人传 火影忍者新世代|BORUTO: NARUTO NEXT GENERATIONS|2017|anime|adoption,childcast,cyborg,deathgame|||other|火但分一般 AniList 56 / pop 229517
+一拳超人 第三季|One Punch Man 3|2025|anime|adultcast,antihero,cosmichorror,cyborg|||other|火但分一般 AniList 50 / pop 158365
+终末的女武神|Shuumatsu no Valkyrie|2021|anime|adultcast,afterlife,did,ensemble|||other|火但分一般 AniList 67 / pop 135895
+侦探已经死了|Tantei wa Mou, Shindeiru.|2021|anime|achrono,agegap,ai,alien|||other|火但分一般 AniList 61 / pop 135311
+加速世界|Accel World|2012|anime|bullying,femalelead,henshin,hetero|||other|火但分一般 AniList 67 / pop 134675
+人渣的本愿|Kuzu no Honkai|2017|anime|agegap,bisexual,comingofage,fakelove|||other|火但分一般 AniList 68 / pop 185541
+新妹魔王的契约者|Shinmai Maou no Testament|2015|anime|agegap,classiclit,demon,femalecast|||other|火但分一般 AniList 63 / pop 166041
+女友成双|Kanojo mo Kanojo|2021|anime|cohabit,cosplay,crossdress,femalecast|||other|火但分一般 AniList 62 / pop 135428
+掠夺者|Plunderer|2020|anime|femalelead,fugitive,hetero,isekai|||other|火但分一般 AniList 63 / pop 145533
+不正经的魔术讲师与禁忌教典|Rokudenashi Majutsu Koushi to Akashic Records|2017|anime|antihero,femalecast,femharem,gore|||other|火但分一般 AniList 68 / pop 206024
+魔法科高中的劣等生|Mahouka Koukou no Rettousei|2014|anime|adultcast,cgi,femharem,gore|||other|火但分一般 AniList 70 / pop 265577
+约会大作战|Date A Live|2013|anime|alien,cgi,ensemble,femalecast|||other|火但分一般 AniList 68 / pop 253354
+罪恶王冠|Guilty Crown|2011|anime|antihero,bodyhorror,crime,disability|||other|火但分一般 AniList 69 / pop 245739
+学战都市Asterisk|Gakusen Toshi Asterisk|2015|anime|ai,club,femharem,guns|||other|火但分一般 AniList 65 / pop 160114
+漆黑的子弹|Black Bullet|2014|anime|conspiracy,femharem,gore,guns|||other|火但分一般 AniList 67 / pop 199556
+精灵幻想记|Seirei Gensouki|2021|anime|bullying,classwar,femharem,hetero|||other|火但分一般 AniList 69 / pop 145138
+租借女友|Kanojo, Okarishimasu|2020|anime|acting,adultcast,antihero,college|||other|火但分一般 AniList 65 / pop 314637
+政宗君的复仇|Masamune-kun no Revenge|2017|anime|bullying,femalecast,femharem,fitness|||other|火但分一般 AniList 66 / pop 250145
+平凡职业造就世界最强|Arifureta Shokugyou de Sekai Saikyou|2019|anime|altu,antihero,cannibalism,cgi|||other|火但分一般 AniList 65 / pop 237336
+家有女友|Domestic na Kanojo|2019|anime|agegap,club,cohabit,familylife|||other|火但分一般 AniList 63 / pop 228044
+高校之神|THE GOD OF HIGH SCHOOL|2020|anime|adoption,cgi,cult,ensemble|||other|火但分一般 AniList 69 / pop 305311
+六花的勇者|Rokka no Yuusha|2015|anime|assassin,cgi,demon,detective|||other|火但分一般 AniList 69 / pop 136414
+魔王学院的不适任者|Maou Gakuin no Futekigousha: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou|2020|anime|altu,conspiracy,crime,demon|||other|火但分一般 AniList 72 / pop 274707
+盾之勇者成名录 第三季|Tate no Yuusha no Nariagari Season 3|2023|anime|antihero,archery,assassin,cgi|||other|火但分一般 AniList 70 / pop 154500
+无彩限的怪灵世界|Musaigen no Phantom World|2016|anime|club,edu,ensemble,episodic|||other|火但分一般 AniList 65 / pop 140815
+citrus|citrus|2018|anime|agegap,bisexual,brokenfamily,cohabit|||other|火但分一般 AniList 60 / pop 146838
+第一次的辣妹|Hajimete no Gal|2017|anime|bisexual,cosplay,femalelead,femharem|||other|火但分一般 AniList 59 / pop 151892
+散华礼弥|Sankarea|2012|anime|agegap,animals,cohabit,femalelead|||other|火但分一般 AniList 70 / pop 138327
+IS 无限斯特拉托斯|IS: Infinite Stratos|2011|anime|ai,aviation,cgi,club|||other|火但分一般 AniList 61 / pop 136186
+路人女主的养成方法|Saenai Heroine no Sodatekata|2015|anime|club,drawing,ensemble,femalecast|||other|火但分一般 AniList 73 / pop 182194
+Gamers!|Gamers!|2017|anime|boardgame,club,did,ensemble|||other|火但分一般 AniList 65 / pop 178423
+我的朋友很少|Boku wa Tomodachi ga Sukunai|2011|anime|bullying,chuuni,club,crossdress|||other|火但分一般 AniList 67 / pop 169465
+伪恋|Nisekoi|2014|anime|arrmarriage,comingofage,crossdress,fakelove|||other|火但分一般 AniList 73 / pop 273857
+甘城光辉游乐园|Amagi Brilliant Park|2014|anime|amnesia,animals,curse,disability|||other|火但分一般 AniList 72 / pop 168210
+白金终局|Platinum End|2021|anime|adultcast,angel,archery,bullying|||other|火但分一般 AniList 58 / pop 131622
+无能力者娜娜|Munou na Nana|2020|anime|antihero,assassin,bullying,conspiracy|||other|火但分一般 AniList 70 / pop 125142
+骸骨骑士大人异世界冒险中|Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu|2022|anime|cgi,conspiracy,curse,demon|||other|火但分一般 AniList 70 / pop 126423
+战斗员派遣中|Sentouin, Hakenshimasu!|2021|anime|altu,antihero,cannibalism,chimera|||other|火但分一般 AniList 68 / pop 127863
+双星之阴阳师|Sousei no Onmyouji|2016|anime|demon,exorcism,femalelead,ghost|||other|火但分一般 AniList 69 / pop 127486
+哑铃，能举多少公斤|Dumbbell Nan Kilo Moteru?|2019|anime|athletics,boxing,cgdc,cosplay|||other|火但分一般 AniList 70 / pop 126764
+粗点心战争|Dagashi Kashi|2016|anime|econ,edu,episodic,femalecast|||other|火但分一般 AniList 64 / pop 121014
+问题儿童都来自异世界|Mondaiji-tachi ga Isekai kara Kuru Sou desu yo?|2013|anime|delinquent,demon,fairy,fairytale|||other|火但分一般 AniList 70 / pop 124524
+怪物事变|Kemono Jihen|2021|anime|animals,bar,bodyhorror,bullying|||other|火但分一般 AniList 72 / pop 129117
+寄宿学校的朱丽叶|Kishuku Gakkou no Juliet|2018|anime|athletics,bullying,crossdress,femalecast|||other|火但分一般 AniList 73 / pop 119367
+杜鹃的婚约|Kakkou no Iinazuke|2022|anime|altu,arrmarriage,cohabit,cosplay|||other|火但分一般 AniList 67 / pop 117285
+恋爱与谎言|Koi to Uso|2017|anime|arrmarriage,comingofage,crossdress,dystopia|||other|火但分一般 AniList 61 / pop 117112
+噬血狂袭|Strike the Blood|2013|anime|ai,alchemy,angel,anthropo|||other|火但分一般 AniList 66 / pop 129926
+零之使魔|Zero no Tsukaima|2006|anime|aviation,bullying,dragon,femalelead|||other|火但分一般 AniList 68 / pop 159971
+龙珠GT|Dragon Ball GT|1996|anime|ageregression,ai,alien,dragon|||other|火但分一般 AniList 63 / pop 132202
+
 `;

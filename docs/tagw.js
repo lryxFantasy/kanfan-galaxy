@@ -28,7 +28,7 @@
      base 固定 58（保守基准，明确表示"没有投票支撑"），仅参与 spec 修正。
 
    条目数：
-   399
+   465
    ============================================================ */
 
 const TAGW_RAW = String.raw`
@@ -431,6 +431,73 @@ dele 删除人生|len1:54 detective:53 duelmind:53 live:53 police:52 adultcast:5
 活着|family:56 livefilm:54 lenFilm:53 war:52 adultcast:51 comingofage:51 hist:51 social:51 tragedy:51
 大话西游|reincarnation:59 romance:56 timemanip:56 livefilm:54 myth:54 lenFilm:53 magic:53 unrequited:53 parody:52 comedy:51 fantasy:51 hist:51 surrealcomedy:51 tragedy:51
 功夫|gang:58 training:58 livefilm:54 lenFilm:53 stylish:53 martial:52 parody:52 slapstick:52 comedy:51 hist:51 hype:51 school:51
+刀剑神域|virtualworld:99 videogame:93 deathgame:90 sword:85 malelead:84 hetero:82 isekai:81 teencast:81 fairy:77 urbanfantasy:77 femalecast:76 unrequited:70 prison:69 ai:67 timeskip:65 foundfamily:64 tragedy:61 travel:61 amnesia:51 medieval:50
+刀剑神域II|virtualworld:99 videogame:93 malelead:83 isekai:82 royale:82 femalecast:81 guns:78 deathgame:74 sword:74 teencast:74 crossdress:73 femalelead:73 unrequited:70 bullying:67 tragedy:67 assassin:63 kuudere:63 femharem:62 hetero:62 tomboy:58
+东京喰种√A|antihero:85 bodyhorror:76 detective:75 power:75 gore:74 military:73 police:73 urbanfantasy:71 seinen:69 malelead:65 adultcast:62 urban:62 hetero:54 college:52 snow:30 myth:27
+东京喰种:re|amnesia:90 did:90 detective:88 tragedy:84 timeskip:81 police:78 malelead:77 urbanfantasy:77 crossdress:76 bodyhorror:74 gore:72 hikikomori:72 adultcast:62 seinen:62 urban:62 unrequited:47 slapstick:46 femdom:45 martial:34 hetero:31 myth:15
+东京喰种:re 第二季|did:89 timeskip:85 seinen:77 urban:77 urbanfantasy:76 gore:70 malelead:70 timemanip:68 police:64 adultcast:62 bodyhorror:62 hetero:62 dragon:58 trans:54 unrequited:47 cgi:43 myth:27 detective:26 lovetriangle:17
+妖精的尾巴|magic:94 shounen:89 foundfamily:84 dragon:82 ensemble:80 malelead:78 femalelead:76 anthropo:73 timeskip:72 altu:69 power:69 work:69 lostcivil:66 travel:65 demon:63 teencast:59 adoption:56 animals:55 nudity:55 astro:53 tanned:49 medieval:43 adultcast:41 isekai:40
+青之驱魔师|demon:93 exorcism:86 youkai:85 power:84 shounen:84 twins:84 religion:81 malelead:78 adoption:74 teencast:72 urbanfantasy:72 school:70 sword:62 tragedy:58 wuxia:58 bodyhorror:55 club:54 guns:48 cgi:45 horti:34
+Another|memmanip:90 tragedy:87 teencast:85 curse:84 gore:84 school:84 survival:81 urbanfantasy:78 ghost:76 twins:73 kuudere:72 bodyhorror:70 teacher:70 rural:68 femalelead:67 malelead:66 suicide:66 deathgame:65 philosophy:56 seinen:24 assassin:16
+哥布林杀手|goblin:100 revenge:87 rape:84 rehab:83 gore:80 tragedy:78 malelead:77 dungeon:76 nudity:74 adultcast:73 elf:71 magic:70 medieval:69 foundfamily:64 femharem:61 survival:60 cgi:57 sword:57 rural:56 torture:54 god:51
+Darling in the Franxx|cohabit:100 superrobot:94 psychosexual:91 orphan:88 postapoc:88 dystopia:85 kaiju:85 lostcivil:84 monstergirl:83 teencast:83 comingofage:82 memmanip:82 robot:81 tragedy:80 foundfamily:79 conspiracy:78 hetero:78 alien:77 eco:76 malelead:74 lovetriangle:73 travel:73 unrequited:69 lgbt:67 military:67 politics:66 tsundere:65 demon:64 femdom:64 survival:64 pregnancy:63 space:62 yandere:58 bodyhorror:55 femalelead:54 gore:49 timeskip:49 experiment:35 interspecies:35
+狂赌之渊××|gamble:96 twins:84 school:83 femalecast:82 femalelead:82 revenge:79 antihero:78 teencast:78 suicide:77 yandere:76 villainess:73 slavery:69 deathgame:68 ojou:64 genderbend:63 shounen:62 lgbt:61 idol:54 club:52 cgi:25
+恶魔高校DxD|femharem:91 nudity:88 femalecast:85 urbanfantasy:84 malelead:83 angel:82 hetero:79 magic:79 dragon:77 power:77 shounen:77 god:75 demon:74 urban:73 school:72 afterlife:71 foundfamily:64 nekomimi:64 reincarnation:63 nun:62 henshin:60 kuudere:60 monstergirl:55 succubus:52 gore:49 teencast:47 alchemy:46 kemono:29 deathgame:27
+我的妹妹哪有这么可爱|incest:94 otaku:93 hetero:84 tsundere:84 writing:78 cosplay:77 urban:77 femalecast:74 chuuni:72 femharem:68 kuudere:67 teencast:67 malelead:66 familylife:65 comingofage:63 lovetriangle:63 parody:60 school:58 badminton:54 modeling:38
+埃罗芒阿老师|writing:98 childcast:91 drawing:91 hikikomori:90 otaku:86 tsundere:86 femharem:83 nudity:82 assassin:81 hetero:80 malelead:76 femalecast:75 work:72 videogame:69 lovetriangle:68 feet:66 meta:66 parody:66 unrequited:65 femalelead:47 teencast:40
+贤者之孙|magic:91 marriage:89 isekai:88 malelead:85 demon:82 reincarnation:81 adoption:79 altu:77 ensemble:74 school:74 comingofage:70 hetero:69 foundfamily:68 club:63 god:62 ageregression:35 medieval:30
+带着智能手机闯荡异世界|isekai:95 femharem:90 malelead:86 medieval:83 magic:82 marriage:79 twins:70 agegap:67 hetero:67 afterlife:60 kemono:51 femalecast:46 kuudere:39
+异世界魔王与召唤少女的奴隶魔术|isekai:96 magic:85 femharem:83 elf:81 nekomimi:79 malelead:77 antihero:76 demon:74 femalecast:74 slavery:74 nudity:71 power:71 kemono:70 virtualworld:69 kuudere:67 monstergirl:63 slapstick:62 rape:60 tanned:54 curse:31 cohabit:24
+博人传 火影忍者新世代|ninja:97 shounen:92 childcast:84 power:83 malelead:81 royale:81 god:80 sword:79 martial:73 adoption:67 timemanip:54 pingpong:38 did:35 cyborg:30 episodic:30 deathgame:27 school:24
+一拳超人 第三季|superhero:99 surrealcomedy:93 power:91 parody:87 satire:84 cosmichorror:83 malelead:83 urbanfantasy:81 drugs:80 seinen:80 adultcast:77 ensemble:77 malecast:77 urban:77 god:75 cyborg:74 shapeshift:74 kaiju:73 martial:60 ninja:57 sword:57 guns:56 antihero:50
+终末的女武神|god:94 myth:92 did:88 survival:84 adultcast:82 royale:81 power:80 afterlife:79 hist:77 malecast:77 ensemble:74 spear:73 war:73 martial:68 sword:68 femalelead:65 gore:64 nudity:62 seinen:62 samurai:59 timemanip:48
+侦探已经死了|detective:91 bodyswap:86 hetero:86 achrono:85 malelead:81 tragedy:80 terror:78 crime:76 did:75 femalelead:74 power:70 femharem:68 urbanfantasy:67 ai:66 alien:65 amnesia:59 lovetriangle:57 guns:56 idol:53 agegap:51 prison:51 police:49 shapeshift:48 superrobot:43 robot:30 bodyhorror:24
+加速世界|virtualworld:99 videogame:97 henshin:90 lovetriangle:82 timemanip:80 hetero:77 malelead:76 school:70 philosophy:66 bullying:65 femalelead:62 motorcycle:62 teencast:62 isekai:60 kuudere:51
+人渣的本愿|fakelove:95 lovetriangle:95 unrequited:93 bisexual:83 agegap:82 comingofage:80 psychosexual:80 hetero:79 femalelead:76 school:76 tragedy:72 philosophy:70 nudity:66 yuri:65 seinen:62 teencast:62 femalecast:60 lgbt:55 malelead:46
+新妹魔王的契约者|femharem:92 succubus:92 spear:88 femalecast:87 nudity:87 hetero:86 demon:85 slavery:84 henshin:82 malelead:82 sword:79 urban:77 urbanfantasy:77 magic:74 monstergirl:74 kaiju:70 tsundere:69 teencast:66 kuudere:63 school:60 classiclit:59 philosophy:59 teacher:57 agegap:19
+女友成双|femharem:96 lovetriangle:93 hetero:89 malelead:89 femalecast:86 slapstick:86 teencast:83 parody:82 satire:75 tsundere:70 shounen:69 yandere:69 school:67 cohabit:66 nudity:61 cosplay:55 videogame:38 crossdress:22
+掠夺者|war:92 postapoc:88 military:83 tragedy:81 fugitive:79 magic:77 timemanip:77 malelead:72 shounen:70 hetero:69 sword:66 lovetriangle:64 lostcivil:63 femalelead:58 tanned:58 school:54 isekai:36
+不正经的魔术讲师与禁忌教典|magic:93 teacher:88 school:83 femalecast:77 malelead:75 tsundere:64 antihero:62 femharem:58 kuudere:58 gore:50
+魔法科高中的劣等生|magic:92 incest:86 school:83 malelead:80 military:79 terror:78 guns:65 femharem:61 hetero:61 kuudere:56 teencast:55 politics:54 cgi:45 gore:45 nudity:38 adultcast:30
+约会大作战|femharem:93 hetero:91 henshin:90 malelead:84 power:83 timemanip:80 urbanfantasy:80 teencast:78 femalecast:77 urban:77 slapstick:74 yandere:73 lovetriangle:71 kuudere:66 nudity:66 tsundere:66 school:65 parody:64 cgi:63 sword:63 ensemble:62 gore:62 guns:62 alien:15
+罪恶王冠|pandemic:92 terror:90 power:88 dystopia:85 postapoc:85 incest:82 nekomimi:82 realrobot:82 antihero:78 femalelead:77 tragedy:77 urban:73 kuudere:72 politics:72 yandere:68 bodyhorror:67 crime:66 malelead:66 disability:64 nudity:62 femharem:54
+学战都市Asterisk|femharem:82 malelead:80 magic:77 sword:67 school:65 kuudere:63 urbanfantasy:62 teencast:56 robot:51 ai:49 guns:45 vampire:32 club:27 war:26
+漆黑的子弹|postapoc:91 tragedy:85 malelead:80 power:77 kaiju:75 pandemic:75 femharem:70 guns:70 conspiracy:69 suicide:69 military:68 yandere:65 revenge:64 seinen:62 urbanfantasy:62 monstergirl:59 gore:58 kemono:17
+精灵幻想记|reincarnation:100 isekai:93 malelead:87 magic:84 medieval:83 timeskip:80 femharem:79 sword:74 hetero:69 kemono:68 power:64 slavery:60 bullying:58 travel:56 classwar:48 school:48
+租借女友|fakelove:98 lovetriangle:92 femharem:88 unrequited:88 malelead:86 hetero:80 femalecast:78 slapstick:78 college:75 shounen:74 tsundere:74 adultcast:73 work:73 acting:72 feet:66 surrealcomedy:66 urban:62 antihero:43 femalelead:24 nudity:24
+政宗君的复仇|malelead:88 revenge:87 tsundere:87 lovetriangle:86 ojou:83 femalecast:79 school:78 bullying:72 fitness:70 femharem:67 hetero:66 kuudere:65 maid:59 shounen:59
+平凡职业造就世界最强|altu:94 isekai:94 dungeon:90 exiled:89 magic:87 malelead:86 medieval:83 cosmichorror:82 antihero:80 femharem:80 vampire:79 cgi:78 nudity:78 monstergirl:76 femalecast:75 cohabit:74 conspiracy:74 cannibalism:73 chuuni:73 kemono:72 demon:68 guns:68 revenge:68 deathgame:65 dragon:63 tragedy:61 drugs:59 kuudere:58 teencast:54 royale:53 sword:51 tsundere:37 pirate:34 gore:24
+家有女友|lovetriangle:95 cohabit:89 teacher:86 familylife:85 malelead:85 agegap:82 hetero:79 tsundere:78 femalelead:77 femharem:76 nudity:70 school:70 tragedy:70 club:49 lgbt:49 shounen:46
+高校之神|martial:91 god:89 rotoscope:89 urbanfantasy:86 power:83 shounen:82 cult:80 malelead:80 magic:79 teencast:76 foreign:72 urban:61 ensemble:60 sword:60 royale:59 terror:57 cgi:56 kemono:40 adoption:36
+六花的勇者|survival:84 malelead:83 magic:82 fugitive:79 hetero:77 demon:75 detective:75 ensemble:74 monstergirl:72 sword:67 travel:62 kemono:54 assassin:49 kuudere:39 cgi:35
+魔王学院的不适任者|reincarnation:94 demon:92 magic:92 malelead:83 memmanip:82 school:81 power:80 conspiracy:77 war:77 sword:76 twins:73 timemanip:72 hetero:70 kuudere:68 lovetriangle:68 tsundere:64 teencast:62 altu:55 tragedy:54 gore:49 musical:49 crime:47 medieval:30
+盾之勇者成名录 第三季|isekai:96 magic:90 kemono:87 medieval:83 malelead:82 slavery:81 kingdom:73 archery:71 cgi:68 sword:67 martial:63 revenge:63 femharem:62 travel:62 dragon:61 antihero:50 assassin:28 surrealcomedy:24
+无彩限的怪灵世界|exorcism:85 power:84 episodic:75 urbanfantasy:74 femalecast:71 school:71 youkai:68 club:65 ensemble:62 malelead:62 teencast:62 myth:57 teacher:52 femharem:50 tsundere:47 edu:41 kuudere:36 martial:32
+citrus|cohabit:100 yuri:99 lgbt:92 femalelead:87 psychosexual:87 femalecast:86 brokenfamily:85 gyaru:83 teencast:83 lovetriangle:78 school:76 urban:73 kuudere:63 bisexual:59 unrequited:54 agegap:42 teacher:32 nudity:24
+第一次的辣妹|gyaru:96 hetero:93 femharem:84 nudity:82 malelead:78 slapstick:78 teencast:77 cosplay:74 lovetriangle:73 femalelead:67 urban:67 bisexual:66 shounen:66 school:65 work:64 tsundere:62 lgbt:61 tanned:61 unrequited:59 otaku:50 parody:49
+散华礼弥|zombie:96 monstergirl:94 cohabit:89 ojou:89 interspecies:88 rural:80 hetero:79 animals:73 incest:72 shounen:72 tragedy:72 medicine:70 agegap:69 malelead:67 femalelead:66 unrequited:65 lovetriangle:58 maid:58 torture:54 school:50 kuudere:49 nudity:48
+IS 无限斯特拉托斯|femharem:96 realrobot:80 robot:79 malelead:78 school:77 tsundere:77 femalecast:73 crossdress:72 nudity:71 hetero:70 foreign:64 sword:63 teencast:62 aviation:60 kuudere:60 henshin:58 ai:49 cgi:45 club:14
+路人女主的养成方法|otaku:92 femharem:91 writing:90 hetero:86 femalecast:81 malelead:81 meta:81 videogame:81 club:73 ensemble:73 kuudere:72 drawing:69 lovetriangle:69 tsundere:68 nudity:62 school:50
+Gamers!|lovetriangle:89 videogame:85 femharem:83 otaku:82 unrequited:80 hetero:79 parody:78 ensemble:77 school:77 urban:77 slapstick:75 esports:69 club:67 did:67 teencast:67 meta:63 tsundere:62 boardgame:45 nudity:33 malelead:24
+我的朋友很少|club:87 school:85 femharem:84 malelead:83 femalecast:80 hetero:72 tsundere:70 videogame:66 crossdress:61 nudity:60 nun:59 chuuni:54 genderbend:54 bullying:44
+伪恋|lovetriangle:95 femharem:92 fakelove:90 malelead:86 tsundere:83 femalecast:80 school:80 slapstick:79 hetero:78 comingofage:77 yakuza:74 mafia:73 arrmarriage:70 kuudere:63 shounen:61 femalelead:54 gang:51 tomboy:48 crossdress:34
+甘城光辉游乐园|fairy:96 econ:89 work:87 ensemble:86 curse:84 amnesia:83 magic:82 malelead:80 animals:76 urbanfantasy:76 ojou:70 kuudere:68 slapstick:67 mermaid:60 parody:59 disability:55 nudity:52 pirate:51 dungeon:48 dragon:47 surrealcomedy:45 guns:25 hetero:24 school:24
+白金终局|denpa:94 angel:93 tragedy:89 royale:88 god:87 suicide:83 deathgame:80 teencast:80 survival:79 philosophy:76 religion:76 urbanfantasy:76 archery:75 malelead:75 rape:74 urban:74 cosmichorror:73 crime:71 conspiracy:70 power:70 hikikomori:69 henshin:66 hetero:66 shounen:66 cgi:64 yandere:64 bullying:63 ensemble:62 gore:58 lgbt:49 politics:47 kuudere:46 timeskip:44 adultcast:38
+无能力者娜娜|assassin:95 antihero:92 espionage:89 power:89 detective:87 conspiracy:86 crime:86 femalelead:86 teencast:85 tragedy:82 school:80 ensemble:74 rural:71 shounen:71 memmanip:64 necro:63 gore:62 urbanfantasy:62 survival:60 shapeshift:58 bullying:50 kuudere:46 photo:46 revenge:46 zombie:46 timemanip:44 yuri:33
+骸骨骑士大人异世界冒险中|skeleton:100 isekai:91 slavery:87 malelead:84 magic:82 elf:81 sword:78 ninja:75 rape:74 conspiracy:71 kemono:71 curse:69 politics:66 cgi:63 medieval:62 tsundere:59 gore:55 nekomimi:54 demon:51 slapstick:46 dragon:45 nudity:45 food:28
+战斗员派遣中|altu:94 parody:88 antihero:85 isekai:85 femharem:83 malelead:83 chimera:80 femalecast:80 war:80 kuudere:79 tsundere:73 magic:72 guns:70 demon:68 monstergirl:68 disability:62 robot:61 femalelead:56 cyborg:55 langbarrier:52 yandere:51 cannibalism:50
+双星之阴阳师|exorcism:85 shounen:82 magic:77 revenge:77 yandere:73 demon:72 tragedy:69 sword:63 urbanfantasy:62 malelead:54 lovetriangle:51 femalelead:50 ghost:40 twins:36 timeskip:28
+哑铃，能举多少公斤|fitness:100 athletics:92 edu:92 tomboy:86 femalelead:85 femalecast:84 urban:83 tanned:81 episodic:80 gyaru:80 boxing:78 shounen:74 cgdc:73 meta:70 parody:67 teacher:66 food:65 cosplay:61 nudity:54 school:52
+粗点心战争|food:93 work:81 episodic:80 rural:78 edu:75 econ:73 lovetriangle:68 hetero:66 malelead:66 shounen:66 femalecast:33
+问题儿童都来自异世界|isekai:96 god:91 malelead:86 power:86 myth:83 demon:80 fairytale:76 gamble:76 kemono:76 fairy:67 maid:66 vampire:63 delinquent:54 spear:35
+怪物事变|monsterboy:96 youkai:94 childcast:93 femboy:89 demon:85 kemono:85 malelead:83 shounen:81 urbanfantasy:81 detective:77 foundfamily:76 malecast:76 monstergirl:72 urban:70 bodyhorror:68 nekomimi:64 tsundere:64 gore:63 shapeshift:62 tragedy:60 animals:59 vampire:57 orphan:52 lovetriangle:45 bullying:40 rape:36 bar:34 kuudere:26
+寄宿学校的朱丽叶|hetero:90 gang:89 school:83 parody:71 malelead:70 foreign:68 femalecast:64 lovetriangle:64 shounen:63 tsundere:60 athletics:58 crossdress:58 bullying:56 twins:55 femharem:54 lgbt:45
+杜鹃的婚约|arrmarriage:97 lovetriangle:90 malelead:81 femharem:79 hetero:79 school:75 shrine:68 shounen:67 cohabit:66 femalelead:66 cosplay:50 altu:22
+恋爱与谎言|lovetriangle:95 arrmarriage:87 tsundere:77 comingofage:75 hetero:75 school:74 malelead:71 dystopia:62 lgbt:62 shounen:62 teencast:62 yandere:51 harem:43 crossdress:30 otaku:29
+噬血狂袭|vampire:99 femharem:89 spear:88 magic:86 malelead:81 urbanfantasy:74 alchemy:73 school:72 angel:71 witch:71 power:70 ai:66 anthropo:65 gore:62 nudity:61 kuudere:59 terror:49
+零之使魔|isekai:89 magic:82 tsundere:82 femharem:79 sword:79 hetero:77 slapstick:75 slavery:75 malelead:74 ojou:73 school:70 femalelead:67 maid:67 bullying:66 war:64 dragon:62 aviation:58 langbarrier:57 kuudere:39 tanned:35
+龙珠GT|ageregression:93 alien:89 dragon:85 henshin:82 space:81 martial:78 power:77 shounen:75 malelead:74 ai:66 superrobot:62 magic:55
+
 `;
 
 const TAGW = (() => {
