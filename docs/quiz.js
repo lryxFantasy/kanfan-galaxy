@@ -309,7 +309,6 @@ function keyWord(v) {
 /* ---- 打分 ---- */
 function score(v, btn) {
   if (Q.phase !== "card") return;
-  if (Q.queue[Q.idx]) Q.doneKeys.add(brKey(Q.queue[Q.idx]));
   const it = Q.queue[Q.idx];
   if (!it) return;
 

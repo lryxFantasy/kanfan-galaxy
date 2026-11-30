@@ -962,7 +962,10 @@ function draw(ts) {
     }
   }
   if (panVel.x || panVel.y) {
+    /* 惯性同样要写进 camTarget，否则会被下面的缓动拉回（2026-11-30 修） */
     cam.px += panVel.x; cam.py += panVel.y;
+    camTarget.px = (camTarget.px || 0) + panVel.x;
+    camTarget.py = (camTarget.py || 0) + panVel.y;
     panVel.x *= 0.93; panVel.y *= 0.93;
     if (Math.abs(panVel.x) < 0.1 && Math.abs(panVel.y) < 0.1) { panVel.x = 0; panVel.y = 0; }
   }
@@ -1528,7 +1531,11 @@ function bind() {
   if (!canvas) return;
 
   canvas.addEventListener("pointerdown", function (e) {
-    canvas.setPointerCapture(e.pointerId);
+    /* setPointerCapture 在没有活跃指针时会抛 NotFoundError，
+       抛了就会把整个 handler 打断（drag 建不起来 → 拖不动）。
+       真实鼠标/触屏不会触发，但合成事件、某些 WebView、以及
+       指针已被别处 capture 的情况下会（2026-11-30 加固） */
+    try { canvas.setPointerCapture(e.pointerId); } catch (_) {}
     drag = {
       down: true, moved: false,
       x: e.clientX, y: e.clientY,
@@ -1550,8 +1557,13 @@ function bind() {
       const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
       if (Math.abs(dx) + Math.abs(dy) > 4) drag.moved = true;
       if (drag.pan || dim2) {
-        /* Shift / 右键 / 二维模式：平移 */
+        /* Shift / 右键 / 二维模式：平移
+           ⚠️ 必须同时写 camTarget，否则渲染循环里
+           cam.px += (camTarget.px - cam.px) * 0.14 会把刚拖出去的距离按 14%/帧拉回 0，
+           表现就是「拖一下就弹回去」（2026-11-30 修） */
         cam.px += dx; cam.py += dy;
+        camTarget.px = (camTarget.px || 0) + dx;
+        camTarget.py = (camTarget.py || 0) + dy;
         panVel.x = panVel.x * 0.5 + dx * 0.5;
         panVel.y = panVel.y * 0.5 + dy * 0.5;
       } else {
